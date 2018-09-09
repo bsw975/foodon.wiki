@@ -1,0 +1,7 @@
+Welcome to the foodon wiki!
+https://www.globalcitizen.org/en/content/hunger-food-waste-apps/
+1. Chowberry is a Nigeria-based app that allows users to find products close to expiration offered at Nigerian supermarkets (but still safe to eat) at deep discounts.
+2. Co-founded by Tessa Cook and Saasha Celestial-One, OLIO is an app that connects neighbors and local businesses in England to each other enabling them to share surplus food instead of wasting it.
+3. Winnow’s mission is to create a movement of conscientious chefs to reduce the amount of food waste that comes from commercial kitchens. The UK-based smart tech company allows commercial kitchens to weigh and classify every item that is thrown out, and calculates its value. By showing kitchens exactly how much food they waste and how much that costs them, the company hopes to encourage better habits.
+4. Launched in 2016 with a Kickstarter campaign, Food for All is a mobile app through which hungry people can buy restaurants’ leftovers at a discount, helping to increase access to affordable meals while also reducing food waste.
+5. Another app for thrifty restaurant-goers looking for a deal is TangoTab. TangoTab offers users in Dallas, Texas, discounts at local restaurants that they can activate by checking in. For every customer who checks in through the app, TangoTab generates a “Success Fee” that is used to support a local food organization and cover the cost of a meal for someone in need.  
